@@ -1,0 +1,1 @@
+// write a program to take string aasw an input from the user using %c and %s confirm that the string are equal.

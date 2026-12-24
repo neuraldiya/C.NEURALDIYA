@@ -1,0 +1,37 @@
+#include <stdio.h>
+
+void main(){
+    int number;
+    printf("Enter your number: ");
+    scanf("%d",&number);
+
+
+    // mod -> reminder -> % -> 10%3 -> reminder => 1 
+    // add -> + 
+    // sub -> - 
+    // div -> /
+    // mod/reminder -> %
+    // mul -> * 
+    /*
+    
+        any numver divisible by 3 -> reminder will be always ->0
+        rem = 20 % 3;
+        if rem = 0 then it is divisible by 3
+        dataype x = input_number;
+        int rem = input_number % 2; 
+        // to compre we use either '==' ,'>' ,'<'
+        if (reminder == 0 ){
+            printf("This is even number.");
+        }else{
+            printf("this is odd number.")
+        }
+    */
+    if(number = /2){
+        number = even;
+        printf("this is even number\n");
+    }else if (number = not /2 ){
+        printf("this is odd number.");
+    
+        printf("is_even: %d\n",number);
+    
+    }

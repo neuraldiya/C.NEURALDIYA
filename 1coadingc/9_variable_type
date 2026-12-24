@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main(){
+    int a;  
+    char ch = "a" ;
+    ch = "\n" ; // represent new line
+    printf("Hey I am good \t nice");
+    // It represent tab
+    
+    return 0 ;

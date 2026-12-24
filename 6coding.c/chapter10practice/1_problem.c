@@ -1,0 +1,1 @@
+// write a program to read three integers from a file.
